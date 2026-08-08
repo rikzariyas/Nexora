@@ -1,5 +1,5 @@
-import { useEffect, useState } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { useEffect, useState } from "react";
+import { useNavigate } from "react-router-dom";
 
 function Profile() {
   const [user, setUser] = useState(null);
@@ -7,22 +7,24 @@ function Profile() {
   const navigate = useNavigate();
 
   useEffect(() => {
-    const storedUser = JSON.parse(localStorage.getItem('nexora_user')) || null;
+    const storedUser = JSON.parse(localStorage.getItem("nexora_user")) || null;
     setUser(storedUser);
-    const cart = JSON.parse(localStorage.getItem('nexora_cart')) || [];
+    const cart = JSON.parse(localStorage.getItem("nexora_cart")) || [];
     setCartCount(cart.reduce((total, item) => total + item.quantity, 0));
   }, []);
 
   const handleLogout = () => {
-    localStorage.removeItem('nexora_user_logged_in');
-    window.dispatchEvent(new Event('storage'));
-    navigate('/');
+    localStorage.removeItem("nexora_user_logged_in");
+    window.dispatchEvent(new Event("storage"));
+    navigate("/");
   };
 
   if (!user) {
     return (
       <div className="container py-5">
-        <div className="alert alert-warning">No user data found. Please log in.</div>
+        <div className="alert alert-warning">
+          No user data found. Please log in.
+        </div>
       </div>
     );
   }
@@ -33,8 +35,13 @@ function Profile() {
         <div className="col-lg-6">
           <div className="card rounded-4 shadow-sm p-4">
             <div className="d-flex align-items-center gap-4 mb-4">
-              <div className="bg-brand-soft rounded-circle d-flex align-items-center justify-content-center" style={{ width: 80, height: 80 }}>
-                <span className="fs-3 text-brand text-uppercase">{user.fullName?.charAt(0) || 'N'}</span>
+              <div
+                className="bg-brand-soft rounded-circle d-flex align-items-center justify-content-center"
+                style={{ width: 80, height: 80 }}
+              >
+                <span className="fs-3 text-brand text-uppercase">
+                  {user.fullName?.charAt(0) || "N"}
+                </span>
               </div>
               <div>
                 <h2 className="fw-bold mb-1">{user.fullName}</h2>
@@ -55,7 +62,10 @@ function Profile() {
                 </div>
               </div>
             </div>
-            <button className="btn btn-outline-danger w-100" onClick={handleLogout}>
+            <button
+              className="btn btn-outline-danger w-100"
+              onClick={handleLogout}
+            >
               Logout
             </button>
           </div>
