@@ -5,20 +5,39 @@ function Footer() {
         <div className="row gy-4">
           <div className="col-md-5">
             <h5 className="fw-bold">Nexora Books</h5>
-            <p className="text-muted">A modern bookstore experience for readers and collectors. Discover books, save favorites, and shop with confidence.</p>
+            <p className="text-muted">
+              A modern bookstore experience for readers and collectors. Discover
+              books, save favorites, and shop with confidence.
+            </p>
           </div>
           <div className="col-md-2">
             <h6 className="text-uppercase small text-secondary">Shop</h6>
             <ul className="list-unstyled">
-              <li><a className="footer-link" href="/books">Books</a></li>
-              <li><a className="footer-link" href="/cart">Cart</a></li>
+              <li>
+                <a className="footer-link" href="/books">
+                  Books
+                </a>
+              </li>
+              <li>
+                <a className="footer-link" href="/cart">
+                  Cart
+                </a>
+              </li>
             </ul>
           </div>
           <div className="col-md-2">
             <h6 className="text-uppercase small text-secondary">Company</h6>
             <ul className="list-unstyled">
-              <li><a className="footer-link" href="/">Home</a></li>
-              <li><a className="footer-link" href="/login">Login</a></li>
+              <li>
+                <a className="footer-link" href="/">
+                  Home
+                </a>
+              </li>
+              <li>
+                <a className="footer-link" href="/login">
+                  Login
+                </a>
+              </li>
             </ul>
           </div>
           <div className="col-md-3">
