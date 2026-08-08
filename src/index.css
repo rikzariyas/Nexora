@@ -1,0 +1,86 @@
+:root {
+  --brand: #1f2937;
+  --brand-soft: #f8fafc;
+  --accent: #7c3aed;
+  --accent-soft: #ede9fe;
+  --text: #111827;
+  --muted: #6b7280;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, sans-serif;
+  background: #f8fafc;
+  color: var(--text);
+}
+
+.btn-brand {
+  background: var(--accent);
+  border-color: transparent;
+  color: #fff;
+}
+
+.btn-brand:hover,
+.btn-brand:focus {
+  background: #6d28d9;
+  color: #fff;
+}
+
+.bg-brand-soft {
+  background: rgba(124, 58, 237, 0.08);
+}
+
+.book-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.book-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.08);
+}
+
+.hero-section {
+  min-height: 72vh;
+  background: linear-gradient(180deg, rgba(124, 58, 237, 0.14), transparent 65%);
+}
+
+.category-badge {
+  transition: transform 0.2s ease;
+}
+
+.category-badge:hover {
+  transform: translateY(-2px);
+}
+
+.card-book-image {
+  min-height: 260px;
+  object-fit: cover;
+}
+
+.form-control:focus,
+.btn:focus {
+  box-shadow: 0 0 0 0.2rem rgba(124, 58, 237, 0.25);
+}
+
+footer {
+  background: #111827;
+  color: #e5e7eb;
+}
+
+.footer-link {
+  color: #c7d2fe;
+}
+
+.footer-link:hover {
+  color: #fff;
+}
+
+.cart-card {
+  border: 1px solid rgba(15, 23, 42, 0.08);
+}
